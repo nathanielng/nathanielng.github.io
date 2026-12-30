@@ -26,4 +26,5 @@ Notes, guides and small apps on coding, tech and careers.
 ### Notes
 
 - **Career Tips**: [https://nathanielng.github.io/notes/career-tips](https://nathanielng.github.io/notes/career-tips)
+- **Goal Setting for 2027**: [https://nathanielng.github.io/notes/goal-setting-2027](https://nathanielng.github.io/notes/goal-setting-2027)
 - **Google Drive API Access**: [https://nathanielng.github.io/notes/tech/guides/google-drive-api](https://nathanielng.github.io/notes/tech/guides/google-drive-api)

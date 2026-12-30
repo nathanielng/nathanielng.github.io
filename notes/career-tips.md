@@ -15,6 +15,7 @@
 - Example: not "get promoted", but "weekly achievement log, monthly update to my manager, quarterly skill sprint".
 - Keep the goal for direction. Use the system for progress.
 - Related: Scott Adams, *How to Fail at Almost Everything and Still Win Big*; James Clear, *Atomic Habits*.
+- Full process and workbook: [Goal Setting for 2027](goal-setting-2027).
 
 ## Performance
 - **Deliver results, then document them.** Turn projects into quantifiable outcomes (revenue, cost saved, time reduced, users acquired). Keep a concise achievement log.

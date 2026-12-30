@@ -11,6 +11,7 @@ Notes, guides and small apps on coding, tech and careers.
 
 - **Career**
   - [Career Tips](notes/career-tips)
+  - [Goal Setting for 2027](notes/goal-setting-2027)
 - **Tech**
   - Guides
     - [Google Drive API Access](notes/tech/guides/google-drive-api)
