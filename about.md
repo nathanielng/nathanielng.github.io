@@ -1,3 +1,3 @@
 # About
 
-This is a website on algorithms, machine learning, and code development.
+Notes, guides and small apps on coding, tech and careers.

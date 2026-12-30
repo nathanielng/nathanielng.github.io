@@ -1,6 +1,6 @@
-### About
+### Welcome
 
-This is a website on algorithms, AI & machine learning and coding.
+Notes, guides and small apps on coding, tech and careers.
 
 ### Apps
 
@@ -9,4 +9,8 @@ This is a website on algorithms, AI & machine learning and coding.
 
 ### Notes
 
-- **Career Tips**: [https://nathanielng.github.io/notes/career-tips](https://nathanielng.github.io/notes/career-tips)
+- **Career**
+  - [Career Tips](notes/career-tips)
+- **Tech**
+  - Guides
+    - [Google Drive API Access](notes/tech/guides/google-drive-api)

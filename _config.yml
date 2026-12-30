@@ -2,16 +2,16 @@
 #
 # This config file is meant for settings that affect your whole blog.
 #
-# If you need help with YAML syntax, here are some quick references for you: 
+# If you need help with YAML syntax, here are some quick references for you:
 # https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
 # https://learnxinyminutes.com/docs/yaml/
 
-title: Algorithms and Machine Learning
-description: This is a blog specializing in algorithms and machine learning ❤
+title: Nathaniel Ng
+description: Notes, guides and small apps on coding, tech and careers.
 github_username: nathanielng
 
 # Email and twitter are optional:
-email: 
+email:
 twitter_username: nathanielng
 
 # Set this to true to get LaTeX math equation support
@@ -21,6 +21,11 @@ use_math: true
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
+
+# Only these pages appear in the top menu. Everything else is linked from the home page.
+header_pages:
+  - about.md
 
 titles_from_headings:
   enabled:     true
